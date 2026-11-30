@@ -961,6 +961,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_absorption_voltage
     name: Battery Absorption Voltage
@@ -970,6 +973,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_float_voltage
     name: Battery Float Voltage
@@ -979,6 +985,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_shutdown_capacity
     name: Battery Shutdown Capacity
@@ -1024,6 +1033,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_restart_voltage
     name: Battery Restart Voltage
@@ -1033,6 +1045,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_low_voltage
     name: Battery Low Voltage
@@ -1042,6 +1057,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: max_solar_power
     name: Max Solar Power
@@ -1051,6 +1069,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: max_sell_power
     name: Max Sell Power
@@ -1060,6 +1081,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: gen_peak_shaving_power
     name: Gen Peak Shaving Power
@@ -1069,6 +1093,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: grid_peak_shaving_power
     name: Grid Peak Shaving Power
@@ -1078,6 +1105,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog1_power
     name: Prog1 Power
@@ -1087,6 +1117,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog1_capacity
     name: Prog1 Capacity
@@ -1108,6 +1141,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog2_power
     name: Prog2 Power
@@ -1117,6 +1153,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog2_capacity
     name: Prog2 Capacity
@@ -1138,6 +1177,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog3_power
     name: Prog3 Power
@@ -1147,6 +1189,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog3_capacity
     name: Prog3 Capacity
@@ -1168,6 +1213,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog4_power
     name: Prog4 Power
@@ -1177,6 +1225,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog4_capacity
     name: Prog4 Capacity
@@ -1198,6 +1249,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog5_power
     name: Prog5 Power
@@ -1207,6 +1261,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog5_capacity
     name: Prog5 Capacity
@@ -1228,6 +1285,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog6_power
     name: Prog6 Power
@@ -1237,6 +1297,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog6_capacity
     name: Prog6 Capacity
@@ -1258,6 +1321,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: grid_charge_battery_current
     name: Grid Charge Battery Current
@@ -1267,6 +1333,9 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    min: 0
+    max: 185
+    step: 1
 
   - key: battery_max_charge_current
     name: Battery Max Charge Current
@@ -1276,6 +1345,9 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    min: 0
+    max: 185
+    step: 1
 
   - key: battery_max_discharge_current
     name: Battery Max Discharge Current
@@ -1285,6 +1357,9 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    min: 0
+    max: 185
+    step: 1
 
   - key: essential_power
     name: Essential Power
