@@ -1,7 +1,7 @@
 # SunSynk / Deye single-phase hybrid register map for SYNK-8K-SG05LP1.
 # SunSynk single-phase register definitions (addresses and scales).
-# Omitted for now: non-contiguous multi-register values,
-# overlapping AUX aliases, and control_mode.
+# Omitted: non-contiguous multi-register values, overlapping AUX aliases,
+# and control_mode / battery type (left alone on purpose).
 # Binary switches use nonzero-after-mask = True (no explicit on value yet).
 manufacturer: Sunsynk
 model: SYNK-8K-SG05LP1
@@ -612,6 +612,16 @@ registers:
     access: write
     binary: true
 
+  - key: gen_charge_enabled
+    name: Gen Charge Enabled
+    address: 231
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
   - key: priority_load
     name: Priority Load
     address: 243
@@ -785,6 +795,17 @@ registers:
       8: Backup
       12: Charge
 
+  - key: prog1_sell
+    name: Prog1 Sell
+    address: 274
+    function: holding
+    data_type: uint16
+    bitmask: 0x40
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
   - key: prog2_charge
     name: Prog2 Charge
     address: 275
@@ -814,6 +835,17 @@ registers:
       4: General
       8: Backup
       12: Charge
+
+  - key: prog2_sell
+    name: Prog2 Sell
+    address: 275
+    function: holding
+    data_type: uint16
+    bitmask: 0x40
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
 
   - key: prog3_charge
     name: Prog3 Charge
@@ -845,6 +877,17 @@ registers:
       8: Backup
       12: Charge
 
+  - key: prog3_sell
+    name: Prog3 Sell
+    address: 276
+    function: holding
+    data_type: uint16
+    bitmask: 0x40
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
   - key: prog4_charge
     name: Prog4 Charge
     address: 277
@@ -874,6 +917,17 @@ registers:
       4: General
       8: Backup
       12: Charge
+
+  - key: prog4_sell
+    name: Prog4 Sell
+    address: 277
+    function: holding
+    data_type: uint16
+    bitmask: 0x40
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
 
   - key: prog5_charge
     name: Prog5 Charge
@@ -905,6 +959,17 @@ registers:
       8: Backup
       12: Charge
 
+  - key: prog5_sell
+    name: Prog5 Sell
+    address: 278
+    function: holding
+    data_type: uint16
+    bitmask: 0x40
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
   - key: prog6_charge
     name: Prog6 Charge
     address: 279
@@ -935,6 +1000,17 @@ registers:
       8: Backup
       12: Charge
 
+  - key: prog6_sell
+    name: Prog6 Sell
+    address: 279
+    function: holding
+    data_type: uint16
+    bitmask: 0x40
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
   - key: aux_l1_voltage
     name: AUX L1 Voltage
     address: 181
@@ -961,6 +1037,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_absorption_voltage
     name: Battery Absorption Voltage
@@ -970,6 +1049,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_float_voltage
     name: Battery Float Voltage
@@ -979,6 +1061,21 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
+
+  - key: battery_capacity_ah
+    name: Battery Capacity
+    address: 204
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: "Ah"
+    access: write
+    min: 0
+    max: 2000
+    step: 1
 
   - key: battery_shutdown_capacity
     name: Battery Shutdown Capacity
@@ -1024,6 +1121,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_restart_voltage
     name: Battery Restart Voltage
@@ -1033,6 +1133,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: battery_low_voltage
     name: Battery Low Voltage
@@ -1042,6 +1145,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: max_solar_power
     name: Max Solar Power
@@ -1051,6 +1157,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: max_sell_power
     name: Max Sell Power
@@ -1060,6 +1169,21 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
+
+  - key: grid_trickle_feed
+    name: Grid Trickle Feed
+    address: 206
+    function: holding
+    data_type: int16
+    scale: 1
+    unit: "W"
+    access: write
+    min: -500
+    max: 500
+    step: 1
 
   - key: gen_peak_shaving_power
     name: Gen Peak Shaving Power
@@ -1069,6 +1193,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: grid_peak_shaving_power
     name: Grid Peak Shaving Power
@@ -1078,6 +1205,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog1_power
     name: Prog1 Power
@@ -1087,6 +1217,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog1_capacity
     name: Prog1 Capacity
@@ -1108,6 +1241,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog2_power
     name: Prog2 Power
@@ -1117,6 +1253,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog2_capacity
     name: Prog2 Capacity
@@ -1138,6 +1277,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog3_power
     name: Prog3 Power
@@ -1147,6 +1289,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog3_capacity
     name: Prog3 Capacity
@@ -1168,6 +1313,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog4_power
     name: Prog4 Power
@@ -1177,6 +1325,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog4_capacity
     name: Prog4 Capacity
@@ -1198,6 +1349,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog5_power
     name: Prog5 Power
@@ -1207,6 +1361,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog5_capacity
     name: Prog5 Capacity
@@ -1228,6 +1385,9 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
 
   - key: prog6_power
     name: Prog6 Power
@@ -1237,6 +1397,9 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    min: 0
+    max: 8000
+    step: 1
 
   - key: prog6_capacity
     name: Prog6 Capacity
@@ -1258,6 +1421,69 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    min: 41
+    max: 60
+    step: 0.01
+
+  - key: gen_charge_start_voltage
+    name: Gen Charge Start Voltage
+    address: 225
+    function: holding
+    data_type: uint16
+    scale: 0.01
+    unit: "V"
+    access: write
+    min: 41
+    max: 60
+    step: 0.01
+
+  - key: gen_charge_start_soc
+    name: Gen Charge Start Capacity
+    address: 226
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: "%"
+    access: write
+    min: 0
+    max: 100
+    step: 1
+
+  - key: gen_charge_current
+    name: Gen Charge Current
+    address: 227
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: "A"
+    access: write
+    min: 0
+    max: 185
+    step: 1
+
+  - key: grid_charge_start_voltage
+    name: Grid Charge Start Voltage
+    address: 228
+    function: holding
+    data_type: uint16
+    scale: 0.01
+    unit: "V"
+    access: write
+    min: 41
+    max: 60
+    step: 0.01
+
+  - key: grid_charge_start_soc
+    name: Grid Charge Start Capacity
+    address: 229
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: "%"
+    access: write
+    min: 0
+    max: 100
+    step: 1
 
   - key: grid_charge_battery_current
     name: Grid Charge Battery Current
@@ -1267,6 +1493,9 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    min: 0
+    max: 185
+    step: 1
 
   - key: battery_max_charge_current
     name: Battery Max Charge Current
@@ -1276,6 +1505,9 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    min: 0
+    max: 185
+    step: 1
 
   - key: battery_max_discharge_current
     name: Battery Max Discharge Current
@@ -1285,6 +1517,9 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    min: 0
+    max: 185
+    step: 1
 
   - key: essential_power
     name: Essential Power
