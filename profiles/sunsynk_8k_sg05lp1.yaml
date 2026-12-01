@@ -16,6 +16,7 @@ registers:
     scale: 1
     unit: ""
     access: read
+    poll_group: background
 
   - key: battery_soc
     name: Battery SOC
@@ -347,6 +348,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_battery_charge
     name: Day Battery Charge
@@ -356,6 +358,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_battery_discharge
     name: Day Battery Discharge
@@ -365,6 +368,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_grid_import
     name: Day Grid Import
@@ -374,6 +378,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_grid_export
     name: Day Grid Export
@@ -383,6 +388,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_load_energy
     name: Day Load Energy
@@ -392,6 +398,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_pv_energy
     name: Day PV Energy
@@ -401,6 +408,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: day_reactive_energy
     name: Day Reactive Energy
@@ -410,6 +418,7 @@ registers:
     scale: 0.1
     unit: kVarh
     access: read
+    poll_group: background
 
   - key: month_grid_energy
     name: Month Grid Energy
@@ -419,6 +428,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: month_load_energy
     name: Month Load Energy
@@ -428,6 +438,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: month_pv_energy
     name: Month PV Energy
@@ -437,6 +448,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_active_energy
     name: Total Active Energy
@@ -448,6 +460,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_battery_charge
     name: Total Battery Charge
@@ -459,6 +472,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_battery_discharge
     name: Total Battery Discharge
@@ -470,6 +484,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_grid_export
     name: Total Grid Export
@@ -481,6 +496,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_grid_import
     name: Total Grid Import
@@ -492,6 +508,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_load_energy
     name: Total Load Energy
@@ -503,6 +520,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: total_pv_energy
     name: Total PV Energy
@@ -514,6 +532,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: year_grid_export
     name: Year Grid Export
@@ -525,6 +544,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: year_load_energy
     name: Year Load Energy
@@ -536,6 +556,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: year_pv_energy
     name: Year PV Energy
@@ -547,6 +568,7 @@ registers:
     scale: 0.1
     unit: kWh
     access: read
+    poll_group: background
 
   - key: rated_power
     name: Rated Power
@@ -558,6 +580,7 @@ registers:
     scale: 0.1
     unit: W
     access: read
+    poll_group: background
 
   - key: device_type
     name: Device Type
@@ -567,6 +590,7 @@ registers:
     scale: 1
     unit: ""
     access: read
+    poll_group: background
     options:
       2: String Inverter
       3: Single-phase hybrid
@@ -586,6 +610,7 @@ registers:
     scale: 1
     unit: ""
     access: read
+    poll_group: background
 
   - key: overall_state
     name: Overall State
@@ -622,6 +647,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: gen_charge_enabled
@@ -632,6 +658,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: priority_load
@@ -643,6 +670,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: solar_export
@@ -654,6 +682,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: use_timer
@@ -665,6 +694,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: peak_shaving
@@ -676,6 +706,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: gen_peak_shaving
@@ -687,6 +718,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: grid_peak_shaving
@@ -698,6 +730,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: grid_always_on
@@ -709,6 +742,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: inverter_enabled
@@ -719,6 +753,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: aux_port_usage
@@ -729,6 +764,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: Disable
       1: Smartload
@@ -742,6 +778,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: Export First
       1: Zero Export To Load
@@ -755,6 +792,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: Lead
       1: Lithium
@@ -767,6 +805,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: Voltage
       1: Capacity
@@ -780,6 +819,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: force_generator_on
@@ -791,6 +831,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: grid_nominal_frequency
@@ -801,6 +842,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: 50 Hz
       1: 60 Hz
@@ -813,6 +855,7 @@ registers:
     scale: 0.1
     unit: V
     access: write
+    poll_group: background
     min: 100
     max: 290
 
@@ -824,6 +867,7 @@ registers:
     scale: 0.1
     unit: V
     access: write
+    poll_group: background
     min: 100
     max: 290
 
@@ -835,6 +879,7 @@ registers:
     scale: 0.01
     unit: Hz
     access: write
+    poll_group: background
     min: 45
     max: 65
 
@@ -846,6 +891,7 @@ registers:
     scale: 0.01
     unit: Hz
     access: write
+    poll_group: background
     min: 45
     max: 65
 
@@ -857,6 +903,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   # Sunsynk AUX LOAD: Aux Load ON/OFF Batt (SOC or voltage).
@@ -868,6 +915,7 @@ registers:
     scale: 0.01
     unit: V
     access: write
+    poll_group: background
     min: 38
     max: 63
     step: 0.01
@@ -880,6 +928,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
 
@@ -891,6 +940,7 @@ registers:
     scale: 0.01
     unit: V
     access: write
+    poll_group: background
     min: 38
     max: 63
     step: 0.01
@@ -903,6 +953,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
 
@@ -914,6 +965,7 @@ registers:
     scale: 0.1
     unit: h
     access: write
+    poll_group: background
     min: 0
     max: 24
 
@@ -925,6 +977,7 @@ registers:
     scale: 0.1
     unit: h
     access: write
+    poll_group: background
     min: 0
     max: 24
 
@@ -936,6 +989,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: PYLON CAN
       1: SACRED SUN RS485
@@ -967,6 +1021,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: No Grid or Gen
       1: Allow Grid
@@ -982,6 +1037,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: None
       4: General
@@ -997,6 +1053,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: prog2_charge
@@ -1008,6 +1065,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: No Grid or Gen
       1: Allow Grid
@@ -1023,6 +1081,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: None
       4: General
@@ -1038,6 +1097,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: prog3_charge
@@ -1049,6 +1109,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: No Grid or Gen
       1: Allow Grid
@@ -1064,6 +1125,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: None
       4: General
@@ -1079,6 +1141,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: prog4_charge
@@ -1090,6 +1153,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: No Grid or Gen
       1: Allow Grid
@@ -1105,6 +1169,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: None
       4: General
@@ -1120,6 +1185,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: prog5_charge
@@ -1131,6 +1197,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: No Grid or Gen
       1: Allow Grid
@@ -1146,6 +1213,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: None
       4: General
@@ -1161,6 +1229,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: prog6_charge
@@ -1172,6 +1241,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: No Grid or Gen
       1: Allow Grid
@@ -1187,6 +1257,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     options:
       0: None
       4: General
@@ -1202,6 +1273,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
     binary: true
 
   - key: aux_l1_voltage
@@ -1230,6 +1302,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1242,6 +1315,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1254,6 +1328,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1266,6 +1341,7 @@ registers:
     scale: 1
     unit: "Ah"
     access: write
+    poll_group: background
     min: 0
     max: 2000
     step: 1
@@ -1278,6 +1354,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1290,6 +1367,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1302,6 +1380,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1314,6 +1393,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1326,6 +1406,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1338,6 +1419,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1350,6 +1432,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1362,6 +1445,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1374,6 +1458,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: -500
     max: 500
     step: 1
@@ -1386,6 +1471,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1398,6 +1484,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1410,6 +1497,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1422,6 +1510,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1434,6 +1523,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1446,6 +1536,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1458,6 +1549,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1470,6 +1562,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1482,6 +1575,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1494,6 +1588,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1506,6 +1601,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1518,6 +1614,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1530,6 +1627,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1542,6 +1640,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1554,6 +1653,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1566,6 +1666,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1578,6 +1679,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1590,6 +1692,7 @@ registers:
     scale: 1
     unit: "W"
     access: write
+    poll_group: background
     min: 0
     max: 8000
     step: 1
@@ -1602,6 +1705,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1614,6 +1718,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1626,6 +1731,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1638,6 +1744,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1650,6 +1757,7 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    poll_group: background
     min: 0
     max: 185
     step: 1
@@ -1662,6 +1770,7 @@ registers:
     scale: 0.01
     unit: "V"
     access: write
+    poll_group: background
     min: 41
     max: 60
     step: 0.01
@@ -1674,6 +1783,7 @@ registers:
     scale: 1
     unit: "%"
     access: write
+    poll_group: background
     min: 0
     max: 100
     step: 1
@@ -1686,6 +1796,7 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    poll_group: background
     min: 0
     max: 185
     step: 1
@@ -1698,6 +1809,7 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    poll_group: background
     min: 0
     max: 185
     step: 1
@@ -1710,6 +1822,7 @@ registers:
     scale: 1
     unit: "A"
     access: write
+    poll_group: background
     min: 0
     max: 185
     step: 1
@@ -1813,6 +1926,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
 
   - key: prog2_time
     name: Prog2 Time
@@ -1822,6 +1936,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
 
   - key: prog3_time
     name: Prog3 Time
@@ -1831,6 +1946,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
 
   - key: prog4_time
     name: Prog4 Time
@@ -1840,6 +1956,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
 
   - key: prog5_time
     name: Prog5 Time
@@ -1849,6 +1966,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
 
   - key: prog6_time
     name: Prog6 Time
@@ -1858,6 +1976,7 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
 
   - key: sd_status
     name: SD Status
@@ -1905,3 +2024,4 @@ registers:
     scale: 1
     unit: ""
     access: write
+    poll_group: background
