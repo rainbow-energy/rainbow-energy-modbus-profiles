@@ -1,8 +1,9 @@
 # SunSynk / Deye single-phase hybrid register map for SYNK-8K-SG05LP1.
 # SunSynk single-phase register definitions (addresses and scales).
-# Omitted: overlapping AUX aliases, and control_mode / battery type
-# (left alone on purpose).
+# Omitted: overlapping AUX aliases (left alone on purpose).
 # Binary switches use nonzero-after-mask = True (no explicit on value yet).
+# Work mode is key load_limit (Solar Assistant "Work mode").
+# Energy pattern is key priority_load (Load first when on).
 manufacturer: Sunsynk
 model: SYNK-8K-SG05LP1
 registers:
@@ -634,7 +635,7 @@ registers:
     binary: true
 
   - key: priority_load
-    name: Priority Load
+    name: Energy Pattern Load First
     address: 243
     function: holding
     data_type: uint16
@@ -734,7 +735,7 @@ registers:
       2: Generator
 
   - key: load_limit
-    name: Load Limit
+    name: Work Mode
     address: 244
     function: holding
     data_type: uint16
@@ -742,9 +743,152 @@ registers:
     unit: ""
     access: write
     options:
-      0: Allow Export
-      1: Essentials
-      2: Zero Export
+      0: Export First
+      1: Zero Export To Load
+      2: Zero Export To CT
+
+  - key: battery_type
+    name: Battery Type
+    address: 200
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: ""
+    access: write
+    options:
+      0: Lead
+      1: Lithium
+
+  - key: force_off_grid
+    name: Force Off Grid
+    address: 281
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
+  - key: force_generator_on
+    name: Force Generator On
+    address: 326
+    function: holding
+    data_type: uint16
+    bitmask: 0x2000
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
+  - key: grid_nominal_frequency
+    name: Grid Nominal Frequency
+    address: 285
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: ""
+    access: write
+    options:
+      0: 50 Hz
+      1: 60 Hz
+
+  - key: grid_voltage_high
+    name: Grid Voltage High
+    address: 287
+    function: holding
+    data_type: uint16
+    scale: 0.1
+    unit: V
+    access: write
+    min: 100
+    max: 290
+
+  - key: grid_voltage_low
+    name: Grid Voltage Low
+    address: 288
+    function: holding
+    data_type: uint16
+    scale: 0.1
+    unit: V
+    access: write
+    min: 100
+    max: 290
+
+  - key: grid_frequency_high
+    name: Grid Frequency High
+    address: 289
+    function: holding
+    data_type: uint16
+    scale: 0.01
+    unit: Hz
+    access: write
+    min: 45
+    max: 65
+
+  - key: grid_frequency_low
+    name: Grid Frequency Low
+    address: 290
+    function: holding
+    data_type: uint16
+    scale: 0.01
+    unit: Hz
+    access: write
+    min: 45
+    max: 65
+
+  - key: generator_grid_side
+    name: Generator Connected To Grid Input
+    address: 291
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: ""
+    access: write
+    binary: true
+
+  - key: gen_stop_capacity
+    name: Generator Stop Capacity
+    address: 237
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: "%"
+    access: write
+    min: 0
+    max: 100
+
+  - key: gen_start_capacity
+    name: Generator Start Capacity
+    address: 239
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: "%"
+    access: write
+    min: 0
+    max: 100
+
+  - key: gen_operating_time
+    name: Generator Max Run Time
+    address: 223
+    function: holding
+    data_type: uint16
+    scale: 0.1
+    unit: h
+    access: write
+    min: 0
+    max: 24
+
+  - key: gen_cooling_time
+    name: Generator Down Time
+    address: 224
+    function: holding
+    data_type: uint16
+    scale: 0.1
+    unit: h
+    access: write
+    min: 0
+    max: 24
 
   - key: bms_protocol
     name: BMS Protocol
