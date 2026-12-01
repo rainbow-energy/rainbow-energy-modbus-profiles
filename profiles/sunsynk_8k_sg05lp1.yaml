@@ -26,6 +26,7 @@ registers:
     scale: 1
     unit: "%"
     access: read
+    aggregate: mean
 
   - key: battery_temperature
     name: Battery Temperature
@@ -53,6 +54,7 @@ registers:
     scale: -1
     unit: W
     access: read
+    aggregate: sum
 
   - key: battery_current
     name: Battery Current
@@ -164,6 +166,7 @@ registers:
     scale: 1
     unit: W
     access: read
+    aggregate: sum
 
   - key: grid_ld_power
     name: Grid LD Power
@@ -209,6 +212,7 @@ registers:
     scale: 1
     unit: W
     access: read
+    aggregate: sum
 
   - key: load_l1_power
     name: Load L1 Power
@@ -332,6 +336,7 @@ registers:
     data_type: math
     unit: W
     access: read
+    aggregate: sum
     sources:
       - key: pv1_power
         factor: 1
@@ -359,6 +364,7 @@ registers:
     unit: kWh
     access: read
     poll_group: background
+    aggregate: sum
 
   - key: day_battery_discharge
     name: Day Battery Discharge
@@ -369,6 +375,7 @@ registers:
     unit: kWh
     access: read
     poll_group: background
+    aggregate: sum
 
   - key: day_grid_import
     name: Day Grid Import
@@ -379,6 +386,7 @@ registers:
     unit: kWh
     access: read
     poll_group: background
+    aggregate: sum
 
   - key: day_grid_export
     name: Day Grid Export
@@ -389,6 +397,7 @@ registers:
     unit: kWh
     access: read
     poll_group: background
+    aggregate: sum
 
   - key: day_load_energy
     name: Day Load Energy
@@ -399,6 +408,7 @@ registers:
     unit: kWh
     access: read
     poll_group: background
+    aggregate: sum
 
   - key: day_pv_energy
     name: Day PV Energy
@@ -409,6 +419,7 @@ registers:
     unit: kWh
     access: read
     poll_group: background
+    aggregate: sum
 
   - key: day_reactive_energy
     name: Day Reactive Energy
