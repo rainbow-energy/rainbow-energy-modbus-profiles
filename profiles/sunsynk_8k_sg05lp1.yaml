@@ -26,6 +26,7 @@ registers:
     scale: 1
     unit: "%"
     access: read
+    aggregate: mean
 
   - key: battery_temperature
     name: Battery Temperature
@@ -53,6 +54,7 @@ registers:
     scale: -1
     unit: W
     access: read
+    aggregate: sum
 
   - key: battery_current
     name: Battery Current
@@ -164,6 +166,7 @@ registers:
     scale: 1
     unit: W
     access: read
+    aggregate: sum
 
   - key: grid_ld_power
     name: Grid LD Power
@@ -209,6 +212,7 @@ registers:
     scale: 1
     unit: W
     access: read
+    aggregate: sum
 
   - key: load_l1_power
     name: Load L1 Power
@@ -332,6 +336,7 @@ registers:
     data_type: math
     unit: W
     access: read
+    aggregate: sum
     sources:
       - key: pv1_power
         factor: 1
