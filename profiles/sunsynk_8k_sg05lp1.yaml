@@ -759,6 +759,19 @@ registers:
       0: Lead
       1: Lithium
 
+  - key: battery_operation
+    name: Battery Operation
+    address: 213
+    function: holding
+    data_type: uint16
+    scale: 1
+    unit: ""
+    access: write
+    options:
+      0: Voltage
+      1: Capacity
+      2: No Battery
+
   - key: force_off_grid
     name: Force Off Grid
     address: 281
@@ -846,6 +859,18 @@ registers:
     access: write
     binary: true
 
+  - key: gen_stop_voltage
+    name: Generator Stop Voltage
+    address: 236
+    function: holding
+    data_type: uint16
+    scale: 0.01
+    unit: V
+    access: write
+    min: 38
+    max: 63
+    step: 0.01
+
   - key: gen_stop_capacity
     name: Generator Stop Capacity
     address: 237
@@ -856,6 +881,18 @@ registers:
     access: write
     min: 0
     max: 100
+
+  - key: gen_start_voltage
+    name: Generator Start Voltage
+    address: 238
+    function: holding
+    data_type: uint16
+    scale: 0.01
+    unit: V
+    access: write
+    min: 38
+    max: 63
+    step: 0.01
 
   - key: gen_start_capacity
     name: Generator Start Capacity
@@ -1675,6 +1712,16 @@ registers:
     min: 0
     max: 185
     step: 1
+
+  # SA load_percentage; 100/rated_power for this 8k model.
+  - key: load_percentage
+    name: Load Percentage
+    data_type: math
+    unit: "%"
+    access: read
+    sources:
+      - key: load_power
+        factor: 0.0125
 
   - key: essential_power
     name: Essential Power
