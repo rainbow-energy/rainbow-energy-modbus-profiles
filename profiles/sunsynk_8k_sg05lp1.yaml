@@ -6,6 +6,15 @@
 # Energy pattern is key priority_load (Load first when on).
 manufacturer: Sunsynk
 model: SYNK-8K-SG05LP1
+site_totals:
+  - key: site_load_power
+    name: Site Load Power
+    unit: W
+    sources:
+      - key: essential_power
+        aggregate: sum
+      - key: non_essential_power
+        aggregate: first
 registers:
   - key: serial
     name: Serial
