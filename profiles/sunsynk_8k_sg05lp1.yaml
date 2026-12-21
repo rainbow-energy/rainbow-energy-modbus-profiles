@@ -1032,21 +1032,29 @@ registers:
       18: "18"
       19: UNKNOWN RS485
 
-  - key: prog1_charge
-    name: Prog1 Charge
+  - key: prog1_grid_charge
+    name: Prog1 Grid Charge
     address: 274
     function: holding
     data_type: uint16
-    bitmask: 0x03
+    bitmask: 0x01
     scale: 1
     unit: ""
     access: write
     poll_group: background
-    options:
-      0: No Grid or Gen
-      1: Allow Grid
-      2: Allow Gen
-      3: Allow Grid & Gen
+    binary: true
+
+  - key: prog1_gen_charge
+    name: Prog1 Gen Charge
+    address: 274
+    function: holding
+    data_type: uint16
+    bitmask: 0x02
+    scale: 1
+    unit: ""
+    access: write
+    poll_group: background
+    binary: true
 
   - key: prog1_mode
     name: Prog1 Mode
@@ -1076,21 +1084,29 @@ registers:
     poll_group: background
     binary: true
 
-  - key: prog2_charge
-    name: Prog2 Charge
+  - key: prog2_grid_charge
+    name: Prog2 Grid Charge
     address: 275
     function: holding
     data_type: uint16
-    bitmask: 0x03
+    bitmask: 0x01
     scale: 1
     unit: ""
     access: write
     poll_group: background
-    options:
-      0: No Grid or Gen
-      1: Allow Grid
-      2: Allow Gen
-      3: Allow Grid & Gen
+    binary: true
+
+  - key: prog2_gen_charge
+    name: Prog2 Gen Charge
+    address: 275
+    function: holding
+    data_type: uint16
+    bitmask: 0x02
+    scale: 1
+    unit: ""
+    access: write
+    poll_group: background
+    binary: true
 
   - key: prog2_mode
     name: Prog2 Mode
@@ -1120,21 +1136,29 @@ registers:
     poll_group: background
     binary: true
 
-  - key: prog3_charge
-    name: Prog3 Charge
+  - key: prog3_grid_charge
+    name: Prog3 Grid Charge
     address: 276
     function: holding
     data_type: uint16
-    bitmask: 0x03
+    bitmask: 0x01
     scale: 1
     unit: ""
     access: write
     poll_group: background
-    options:
-      0: No Grid or Gen
-      1: Allow Grid
-      2: Allow Gen
-      3: Allow Grid & Gen
+    binary: true
+
+  - key: prog3_gen_charge
+    name: Prog3 Gen Charge
+    address: 276
+    function: holding
+    data_type: uint16
+    bitmask: 0x02
+    scale: 1
+    unit: ""
+    access: write
+    poll_group: background
+    binary: true
 
   - key: prog3_mode
     name: Prog3 Mode
@@ -1164,21 +1188,29 @@ registers:
     poll_group: background
     binary: true
 
-  - key: prog4_charge
-    name: Prog4 Charge
+  - key: prog4_grid_charge
+    name: Prog4 Grid Charge
     address: 277
     function: holding
     data_type: uint16
-    bitmask: 0x03
+    bitmask: 0x01
     scale: 1
     unit: ""
     access: write
     poll_group: background
-    options:
-      0: No Grid or Gen
-      1: Allow Grid
-      2: Allow Gen
-      3: Allow Grid & Gen
+    binary: true
+
+  - key: prog4_gen_charge
+    name: Prog4 Gen Charge
+    address: 277
+    function: holding
+    data_type: uint16
+    bitmask: 0x02
+    scale: 1
+    unit: ""
+    access: write
+    poll_group: background
+    binary: true
 
   - key: prog4_mode
     name: Prog4 Mode
@@ -1208,21 +1240,29 @@ registers:
     poll_group: background
     binary: true
 
-  - key: prog5_charge
-    name: Prog5 Charge
+  - key: prog5_grid_charge
+    name: Prog5 Grid Charge
     address: 278
     function: holding
     data_type: uint16
-    bitmask: 0x03
+    bitmask: 0x01
     scale: 1
     unit: ""
     access: write
     poll_group: background
-    options:
-      0: No Grid or Gen
-      1: Allow Grid
-      2: Allow Gen
-      3: Allow Grid & Gen
+    binary: true
+
+  - key: prog5_gen_charge
+    name: Prog5 Gen Charge
+    address: 278
+    function: holding
+    data_type: uint16
+    bitmask: 0x02
+    scale: 1
+    unit: ""
+    access: write
+    poll_group: background
+    binary: true
 
   - key: prog5_mode
     name: Prog5 Mode
@@ -1252,21 +1292,29 @@ registers:
     poll_group: background
     binary: true
 
-  - key: prog6_charge
-    name: Prog6 Charge
+  - key: prog6_grid_charge
+    name: Prog6 Grid Charge
     address: 279
     function: holding
     data_type: uint16
-    bitmask: 0x03
+    bitmask: 0x01
     scale: 1
     unit: ""
     access: write
     poll_group: background
-    options:
-      0: No Grid or Gen
-      1: Allow Grid
-      2: Allow Gen
-      3: Allow Grid & Gen
+    binary: true
+
+  - key: prog6_gen_charge
+    name: Prog6 Gen Charge
+    address: 279
+    function: holding
+    data_type: uint16
+    bitmask: 0x02
+    scale: 1
+    unit: ""
+    access: write
+    poll_group: background
+    binary: true
 
   - key: prog6_mode
     name: Prog6 Mode
